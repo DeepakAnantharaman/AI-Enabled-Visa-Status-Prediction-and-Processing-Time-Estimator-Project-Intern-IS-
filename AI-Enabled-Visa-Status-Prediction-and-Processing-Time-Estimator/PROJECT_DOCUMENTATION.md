@@ -4,7 +4,7 @@
 
 **Author:** Deepak A 
 **Platform:** Infosys Springboard  
-**Repository:** [GitHub - AI-Enabled-Visa-Status-Prediction](https://github.com/rah-ai/AI-Enabled-Visa-Status-Prediction-and-Processing-Time-Estimator)
+**Repository:** [GitHub - AI-Enabled-Visa-Status-Prediction][(https://github.com/rah-ai/AI-Enabled-Visa-Status-Prediction-and-Processing-Time-Estimator](https://github.com/DeepakAnantharaman/AI-Enabled-Visa-Status-Prediction-and-Processing-Time-Estimator-Project-Intern-IS-/tree/main/AI-Enabled-Visa-Status-Prediction-and-Processing-Time-Estimator))
 
 ---
 
