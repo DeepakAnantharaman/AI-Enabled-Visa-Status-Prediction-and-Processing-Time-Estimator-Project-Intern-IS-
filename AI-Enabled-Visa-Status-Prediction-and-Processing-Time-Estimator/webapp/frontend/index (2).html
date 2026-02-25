@@ -1,0 +1,501 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description"
+        content="VisaChronos - AI-powered visa processing time prediction for India visa applications. Get accurate estimates based on 2,000+ real applications.">
+    <title>VisaChronos | AI Visa Processing Time Predictor</title>
+    <link rel="stylesheet" href="styles.css?v=20260212">
+</head>
+
+<body>
+    <header class="header">
+        <div class="container header__inner">
+            <a href="/" class="logo">
+                <!-- Premium Logo: Stylized VC monogram with clock element -->
+                <svg class="logo__icon" width="40" height="40" viewBox="0 0 40 40" fill="none">
+                    <!-- Outer ring - clock face -->
+                    <circle cx="20" cy="20" r="18" stroke="currentColor" stroke-width="2" fill="none" opacity="0.3" />
+                    <circle cx="20" cy="20" r="15" stroke="currentColor" stroke-width="2.5" fill="none" />
+                    <!-- Clock hour markers -->
+                    <circle cx="20" cy="6" r="1.5" fill="var(--accent)" />
+                    <circle cx="34" cy="20" r="1.5" fill="var(--accent)" />
+                    <circle cx="20" cy="34" r="1.5" fill="var(--accent)" />
+                    <circle cx="6" cy="20" r="1.5" fill="var(--accent)" />
+                    <!-- Stylized V shape - main element -->
+                    <path d="M12 12L20 28L28 12" stroke="currentColor" stroke-width="3" stroke-linecap="round"
+                        stroke-linejoin="round" fill="none" />
+                    <!-- Center dot - clock center -->
+                    <circle cx="20" cy="20" r="2.5" fill="var(--accent)" />
+                    <!-- Clock hand pointing to time -->
+                    <line x1="20" y1="20" x2="28" y2="14" stroke="var(--accent)" stroke-width="2"
+                        stroke-linecap="round" />
+                </svg>
+                <div class="logo__text">
+                    <span class="logo__name">VisaChronos</span>
+                    <span class="logo__tagline">AI Visa Time Predictor</span>
+                </div>
+            </a>
+            <nav class="nav">
+                <a href="#technology" class="nav__link">Technology</a>
+                <a href="#analytics" class="nav__link">Analytics</a>
+                <a href="/compare.html" class="nav__link">Compare</a>
+                <a href="/visa-info.html" class="nav__link">Visa Info</a>
+                <button class="theme-toggle" id="theme-toggle" aria-label="Toggle dark mode">
+                    <svg class="icon-moon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                        <path d="M21 12.79A9 9 0 1 1 11.21 3 7 7 0 0 0 21 12.79z" />
+                    </svg>
+                    <svg class="icon-sun" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                        <circle cx="12" cy="12" r="5" />
+                        <path
+                            d="M12 1v2M12 21v2M4.22 4.22l1.42 1.42M18.36 18.36l1.42 1.42M1 12h2M21 12h2M4.22 19.78l1.42-1.42M18.36 5.64l1.42-1.42" />
+                    </svg>
+                </button>
+            </nav>
+        </div>
+    </header>
+
+    <section class="hero">
+        <div class="container hero__inner">
+            <div class="hero__content">
+                <span class="hero__badge">
+                    <svg width="16" height="16" viewBox="0 0 24 24" fill="currentColor">
+                        <circle cx="12" cy="12" r="10" />
+                    </svg>
+                    AI-Powered Predictions
+                </span>
+                <h1 class="hero__title">Know Your Visa Processing Time Before You Apply</h1>
+                <p class="hero__subtitle">
+                    Get accurate processing time estimates for your India visa application.
+                    Our AI model is trained on 2,000+ real visa applications with 77% accuracy.
+                </p>
+                <div class="hero__actions">
+                    <a href="/predict.html" class="btn btn--accent btn--large">Get Estimate Now</a>
+                    <a href="#how-it-works" class="btn btn--ghost">Learn How It Works</a>
+                </div>
+            </div>
+
+            <div class="demo-card">
+                <div class="demo-card__header">Sample Prediction</div>
+                <div class="demo-card__body">
+                    <div class="demo-card__main">
+                        <div class="demo-card__days">6</div>
+                        <div class="demo-card__unit">estimated days</div>
+                    </div>
+                    <div class="demo-card__rows">
+                        <div class="demo-card__row">
+                            <span>Visa Type</span>
+                            <span>Tourist - USA</span>
+                        </div>
+                        <div class="demo-card__row">
+                            <span>Estimated Range</span>
+                            <span>5-7 days</span>
+                        </div>
+                        <div class="demo-card__row">
+                            <span>Risk Level</span>
+                            <span class="text-success">Low</span>
+                        </div>
+                        <div class="demo-card__row">
+                            <span>Approval Likelihood</span>
+                            <span class="text-success">85%</span>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section class="stats-bar">
+        <div class="container stats-bar__inner">
+            <div class="stat">
+                <div class="stat__value">2,000+</div>
+                <div class="stat__label">Applications Analyzed</div>
+            </div>
+            <div class="stat">
+                <div class="stat__value">77%</div>
+                <div class="stat__label">Prediction Accuracy</div>
+            </div>
+            <div class="stat">
+                <div class="stat__value">15+</div>
+                <div class="stat__label">ML Features Used</div>
+            </div>
+            <div class="stat">
+                <div class="stat__value">45+</div>
+                <div class="stat__label">Countries Supported</div>
+            </div>
+        </div>
+    </section>
+
+    <!-- AI/ML Technology Section -->
+    <section class="technology section" id="technology">
+        <div class="container">
+            <div class="section__header">
+                <span class="section__badge">Our Technology</span>
+                <h2 class="section__title">Built with Machine Learning</h2>
+                <p class="section__subtitle">Understanding the AI behind your visa processing predictions</p>
+            </div>
+
+            <div class="tech-grid">
+                <div class="tech-card tech-card--main reveal">
+                    <div class="tech-card__icon">
+                        <svg width="28" height="28" viewBox="0 0 28 28" fill="currentColor">
+                            <rect x="2" y="2" width="10" height="10" rx="2" />
+                            <rect x="16" y="2" width="10" height="10" rx="2" />
+                            <rect x="2" y="16" width="10" height="10" rx="2" />
+                            <rect x="16" y="16" width="10" height="10" rx="2" />
+                        </svg>
+                    </div>
+                    <h3 class="tech-card__title">Linear Regression Model</h3>
+                    <p class="tech-card__text">
+                        Our core prediction engine uses Linear Regression trained on 2,000+ visa applications.
+                        The model learns patterns between applicant features and actual processing times.
+                    </p>
+                    <div class="tech-card__stats">
+                        <div class="tech-stat">
+                            <span class="tech-stat__value">R² = 0.77</span>
+                            <span class="tech-stat__label">Model Score</span>
+                        </div>
+                        <div class="tech-stat">
+                            <span class="tech-stat__value">±2.1 days</span>
+                            <span class="tech-stat__label">Error Margin</span>
+                        </div>
+                        <div class="tech-stat">
+                            <span class="tech-stat__value">15+</span>
+                            <span class="tech-stat__label">Features</span>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="tech-card reveal">
+                    <div class="tech-card__icon">
+                        <svg width="24" height="24" viewBox="0 0 24 24" fill="currentColor">
+                            <path d="M12 2L2 7l10 5 10-5-10-5zM2 17l10 5 10-5M2 12l10 5 10-5" />
+                        </svg>
+                    </div>
+                    <h3 class="tech-card__title">Feature Engineering</h3>
+                    <p class="tech-card__text">
+                        15+ carefully engineered features including nationality, visa type,
+                        seasonal patterns, and application completeness.
+                    </p>
+                </div>
+
+                <div class="tech-card reveal">
+                    <div class="tech-card__icon">
+                        <svg width="24" height="24" viewBox="0 0 24 24" fill="currentColor">
+                            <circle cx="12" cy="12" r="10" />
+                            <path d="M12 6v6l4 2" stroke="white" stroke-width="2" fill="none" />
+                        </svg>
+                    </div>
+                    <h3 class="tech-card__title">Real-Time Prediction</h3>
+                    <p class="tech-card__text">
+                        Instant predictions via our FastAPI backend. Get your estimate
+                        in milliseconds with confidence intervals.
+                    </p>
+                </div>
+
+                <div class="tech-card reveal">
+                    <div class="tech-card__icon">
+                        <svg width="24" height="24" viewBox="0 0 24 24" fill="currentColor">
+                            <path d="M12 22s8-4 8-10V5l-8-3-8 3v7c0 6 8 10 8 10z" />
+                        </svg>
+                    </div>
+                    <h3 class="tech-card__title">Risk Assessment</h3>
+                    <p class="tech-card__text">
+                        Custom scoring algorithm evaluates your application profile
+                        to estimate approval likelihood and identify risk factors.
+                    </p>
+                </div>
+            </div>
+
+            <div class="tech-stack">
+                <span class="tech-stack__label">Tech Stack:</span>
+                <div class="tech-stack__items">
+                    <span class="tech-badge">Python</span>
+                    <span class="tech-badge">Scikit-learn</span>
+                    <span class="tech-badge">Pandas</span>
+                    <span class="tech-badge">FastAPI</span>
+                    <span class="tech-badge">NumPy</span>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Features Section -->
+    <section class="features section" id="features">
+        <div class="container">
+            <div class="section__header">
+                <span class="section__badge">Features</span>
+                <h2 class="section__title">Why VisaChronos?</h2>
+                <p class="section__subtitle">Comprehensive prediction with detailed insights</p>
+            </div>
+
+            <div class="features__grid">
+                <div class="feature-card reveal">
+                    <div class="feature-card__number">01</div>
+                    <h3 class="feature-card__title">AI-Powered Predictions</h3>
+                    <p class="feature-card__text">
+                        Machine learning model trained on thousands of real visa applications for accurate estimates.
+                    </p>
+                </div>
+
+                <div class="feature-card reveal">
+                    <div class="feature-card__number">02</div>
+                    <h3 class="feature-card__title">Historical Comparison</h3>
+                    <p class="feature-card__text">
+                        Compare your estimate with country and visa type averages from our dataset.
+                    </p>
+                </div>
+
+                <div class="feature-card reveal">
+                    <div class="feature-card__number">03</div>
+                    <h3 class="feature-card__title">Confidence Intervals</h3>
+                    <p class="feature-card__text">
+                        Get not just a single estimate, but a range showing minimum and maximum expected days.
+                    </p>
+                </div>
+
+                <div class="feature-card reveal">
+                    <div class="feature-card__number">04</div>
+                    <h3 class="feature-card__title">Risk Assessment</h3>
+                    <p class="feature-card__text">
+                        Custom scoring algorithm estimates approval likelihood based on your profile.
+                    </p>
+                </div>
+
+                <div class="feature-card reveal">
+                    <div class="feature-card__number">05</div>
+                    <h3 class="feature-card__title">Seasonal Adjustments</h3>
+                    <p class="feature-card__text">
+                        Model accounts for peak season (Oct-Mar) when processing times increase 20-30%.
+                    </p>
+                </div>
+
+                <div class="feature-card reveal">
+                    <div class="feature-card__number">06</div>
+                    <h3 class="feature-card__title">Timeline Visualization</h3>
+                    <p class="feature-card__text">
+                        Visual timeline showing your application date and expected completion date.
+                    </p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Analytics Section -->
+    <section class="analytics section" id="analytics">
+        <div class="container">
+            <div class="section__header">
+                <span class="section__badge">Data Insights</span>
+                <h2 class="section__title">Historical Processing Data</h2>
+                <p class="section__subtitle">Visualizations from our 2,000+ application dataset</p>
+            </div>
+
+            <div class="charts-grid">
+                <div class="chart-card reveal">
+                    <div class="chart-card__header">
+                        <div class="chart-card__title">Processing Time by Visa Type</div>
+                        <div class="chart-card__subtitle">Average days per visa category</div>
+                    </div>
+                    <div class="bar-chart">
+                        <div class="bar-chart__item">
+                            <div class="bar-chart__value">6.2</div>
+                            <div class="bar-chart__bar" style="height: 52%"></div>
+                            <div class="bar-chart__label">Tourist</div>
+                        </div>
+                        <div class="bar-chart__item">
+                            <div class="bar-chart__value">8.5</div>
+                            <div class="bar-chart__bar" style="height: 71%"></div>
+                            <div class="bar-chart__label">Business</div>
+                        </div>
+                        <div class="bar-chart__item">
+                            <div class="bar-chart__value">12.3</div>
+                            <div class="bar-chart__bar bar-chart__bar--accent" style="height: 100%"></div>
+                            <div class="bar-chart__label">Student</div>
+                        </div>
+                        <div class="bar-chart__item">
+                            <div class="bar-chart__value">10.1</div>
+                            <div class="bar-chart__bar" style="height: 82%"></div>
+                            <div class="bar-chart__label">Employment</div>
+                        </div>
+                        <div class="bar-chart__item">
+                            <div class="bar-chart__value">5.8</div>
+                            <div class="bar-chart__bar" style="height: 47%"></div>
+                            <div class="bar-chart__label">Medical</div>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="chart-card reveal">
+                    <div class="chart-card__header">
+                        <div class="chart-card__title">Seasonal Processing Trends</div>
+                        <div class="chart-card__subtitle">Monthly variation in processing times</div>
+                    </div>
+                    <div class="bar-chart">
+                        <div class="bar-chart__item">
+                            <div class="bar-chart__value">9.2</div>
+                            <div class="bar-chart__bar bar-chart__bar--accent" style="height: 92%"></div>
+                            <div class="bar-chart__label">Oct</div>
+                        </div>
+                        <div class="bar-chart__item">
+                            <div class="bar-chart__value">10.1</div>
+                            <div class="bar-chart__bar bar-chart__bar--accent" style="height: 100%"></div>
+                            <div class="bar-chart__label">Nov</div>
+                        </div>
+                        <div class="bar-chart__item">
+                            <div class="bar-chart__value">9.8</div>
+                            <div class="bar-chart__bar bar-chart__bar--accent" style="height: 97%"></div>
+                            <div class="bar-chart__label">Dec</div>
+                        </div>
+                        <div class="bar-chart__item">
+                            <div class="bar-chart__value">7.2</div>
+                            <div class="bar-chart__bar" style="height: 72%"></div>
+                            <div class="bar-chart__label">Apr</div>
+                        </div>
+                        <div class="bar-chart__item">
+                            <div class="bar-chart__value">6.5</div>
+                            <div class="bar-chart__bar" style="height: 65%"></div>
+                            <div class="bar-chart__label">Jul</div>
+                        </div>
+                    </div>
+                    <div class="mini-stats">
+                        <div class="mini-stat">
+                            <div class="mini-stat__value">+28%</div>
+                            <div class="mini-stat__label">Peak Impact</div>
+                        </div>
+                        <div class="mini-stat">
+                            <div class="mini-stat__value">Oct-Mar</div>
+                            <div class="mini-stat__label">Peak Months</div>
+                        </div>
+                        <div class="mini-stat">
+                            <div class="mini-stat__value">Apr-Sep</div>
+                            <div class="mini-stat__label">Off-Peak</div>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="chart-card chart-card--full reveal">
+                    <div class="chart-card__header">
+                        <div class="chart-card__title">Processing Time by Nationality</div>
+                        <div class="chart-card__subtitle">Average days for top 8 countries</div>
+                    </div>
+                    <div class="bar-chart">
+                        <div class="bar-chart__item">
+                            <div class="bar-chart__value">6.8</div>
+                            <div class="bar-chart__bar" style="height: 56%"></div>
+                            <div class="bar-chart__label">USA</div>
+                        </div>
+                        <div class="bar-chart__item">
+                            <div class="bar-chart__value">7.2</div>
+                            <div class="bar-chart__bar" style="height: 60%"></div>
+                            <div class="bar-chart__label">UK</div>
+                        </div>
+                        <div class="bar-chart__item">
+                            <div class="bar-chart__value">8.5</div>
+                            <div class="bar-chart__bar" style="height: 71%"></div>
+                            <div class="bar-chart__label">Australia</div>
+                        </div>
+                        <div class="bar-chart__item">
+                            <div class="bar-chart__value">9.1</div>
+                            <div class="bar-chart__bar" style="height: 76%"></div>
+                            <div class="bar-chart__label">Germany</div>
+                        </div>
+                        <div class="bar-chart__item">
+                            <div class="bar-chart__value">10.2</div>
+                            <div class="bar-chart__bar bar-chart__bar--accent" style="height: 85%"></div>
+                            <div class="bar-chart__label">China</div>
+                        </div>
+                        <div class="bar-chart__item">
+                            <div class="bar-chart__value">5.5</div>
+                            <div class="bar-chart__bar" style="height: 46%"></div>
+                            <div class="bar-chart__label">Nepal</div>
+                        </div>
+                        <div class="bar-chart__item">
+                            <div class="bar-chart__value">5.8</div>
+                            <div class="bar-chart__bar" style="height: 48%"></div>
+                            <div class="bar-chart__label">Sri Lanka</div>
+                        </div>
+                        <div class="bar-chart__item">
+                            <div class="bar-chart__value">12.0</div>
+                            <div class="bar-chart__bar bar-chart__bar--accent" style="height: 100%"></div>
+                            <div class="bar-chart__label">Russia</div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- How It Works -->
+    <section class="steps section" id="how-it-works">
+        <div class="container">
+            <div class="section__header">
+                <span class="section__badge">Process</span>
+                <h2 class="section__title">How It Works</h2>
+                <p class="section__subtitle">Get your visa processing estimate in 3 simple steps</p>
+            </div>
+
+            <div class="steps__grid">
+                <div class="step reveal">
+                    <div class="step__line"></div>
+                    <div class="step__number">1</div>
+                    <h3 class="step__title">Enter Your Details</h3>
+                    <p class="step__text">
+                        Fill in your nationality, visa type, and application details in our simple form.
+                    </p>
+                </div>
+
+                <div class="step reveal">
+                    <div class="step__line"></div>
+                    <div class="step__number">2</div>
+                    <h3 class="step__title">AI Analysis</h3>
+                    <p class="step__text">
+                        Our ML model analyzes your profile against 2,000+ historical applications.
+                    </p>
+                </div>
+
+                <div class="step reveal">
+                    <div class="step__number">3</div>
+                    <h3 class="step__title">Get Your Estimate</h3>
+                    <p class="step__text">
+                        Receive your predicted processing time, risk assessment, and comparison data.
+                    </p>
+                </div>
+            </div>
+
+            <div class="steps__cta">
+                <a href="/predict.html" class="btn btn--accent btn--large">Start Your Estimate</a>
+            </div>
+        </div>
+    </section>
+
+    <footer class="footer">
+        <div class="container footer__inner">
+            <div class="footer__brand">
+                <svg width="28" height="28" viewBox="0 0 40 40" fill="none">
+                    <circle cx="20" cy="20" r="15" stroke="rgba(255,255,255,0.5)" stroke-width="2" fill="none" />
+                    <path d="M12 12L20 28L28 12" stroke="rgba(255,255,255,0.8)" stroke-width="3" fill="none" />
+                </svg>
+                <span>VisaChronos</span>
+            </div>
+            <p class="footer__text">© 2026 VisaChronos | Infosys Springboard Project by Deepak A</p>
+            <div class="footer__links">
+                <a href="#technology" class="footer__link">Technology</a>
+                <a href="#analytics" class="footer__link">Analytics</a>
+            </div>
+        </div>
+    </footer>
+
+    <!-- Back to Top Button -->
+    <button id="back-to-top" class="back-to-top" aria-label="Back to top">
+        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round"
+            stroke-linejoin="round">
+            <path d="M18 15l-6-6-6 6" />
+        </svg>
+    </button>
+
+    <script src="app.js?v=20260211"></script>
+</body>
+
+</html>

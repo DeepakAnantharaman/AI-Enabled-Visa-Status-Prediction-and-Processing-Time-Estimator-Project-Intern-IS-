@@ -1,0 +1,618 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description"
+        content="Get your India visa processing time estimate with VisaChronos AI-powered predictions.">
+    <title>Get Estimate | VisaChronos</title>
+    <link rel="stylesheet" href="styles.css?v=20260212">
+</head>
+
+<body class="form-page">
+    <header class="header">
+        <div class="container header__inner">
+            <a href="/" class="logo">
+                <!-- Premium Logo: Stylized VC monogram with clock element -->
+                <svg class="logo__icon" width="40" height="40" viewBox="0 0 40 40" fill="none">
+                    <circle cx="20" cy="20" r="18" stroke="currentColor" stroke-width="2" fill="none" opacity="0.3" />
+                    <circle cx="20" cy="20" r="15" stroke="currentColor" stroke-width="2.5" fill="none" />
+                    <circle cx="20" cy="6" r="1.5" fill="var(--accent)" />
+                    <circle cx="34" cy="20" r="1.5" fill="var(--accent)" />
+                    <circle cx="20" cy="34" r="1.5" fill="var(--accent)" />
+                    <circle cx="6" cy="20" r="1.5" fill="var(--accent)" />
+                    <path d="M12 12L20 28L28 12" stroke="currentColor" stroke-width="3" stroke-linecap="round"
+                        stroke-linejoin="round" fill="none" />
+                    <circle cx="20" cy="20" r="2.5" fill="var(--accent)" />
+                    <line x1="20" y1="20" x2="28" y2="14" stroke="var(--accent)" stroke-width="2"
+                        stroke-linecap="round" />
+                </svg>
+                <div class="logo__text">
+                    <span class="logo__name">VisaChronos</span>
+                    <span class="logo__tagline">AI Visa Time Predictor</span>
+                </div>
+            </a>
+            <nav class="nav">
+                <a href="/" class="nav__link">Home</a>
+                <a href="/#technology" class="nav__link">Technology</a>
+                <a href="/compare.html" class="nav__link">Compare</a>
+                <a href="/visa-info.html" class="nav__link">Visa Info</a>
+                <button class="theme-toggle" id="theme-toggle" aria-label="Toggle dark mode">
+                    <svg class="icon-moon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                        <path d="M21 12.79A9 9 0 1 1 11.21 3 7 7 0 0 0 21 12.79z" />
+                    </svg>
+                    <svg class="icon-sun" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                        <circle cx="12" cy="12" r="5" />
+                        <path
+                            d="M12 1v2M12 21v2M4.22 4.22l1.42 1.42M18.36 18.36l1.42 1.42M1 12h2M21 12h2M4.22 19.78l1.42-1.42M18.36 5.64l1.42-1.42" />
+                    </svg>
+                </button>
+            </nav>
+        </div>
+    </header>
+
+    <div class="form-wrapper">
+        <div class="form-header">
+            <h1 class="form-header__title">Estimate Your Processing Time</h1>
+            <p class="form-header__subtitle">Enter your visa application details for an AI-powered prediction</p>
+        </div>
+
+        <form id="prediction-form" class="form-card">
+            <div class="form-section">
+                <h2 class="form-section__title">Applicant Information</h2>
+
+                <div class="form-row">
+                    <div class="form-group">
+                        <label class="form-label" for="age">
+                            Age <span class="required">*</span>
+                        </label>
+                        <input type="number" id="age" name="age" class="form-input" min="18" max="100"
+                            placeholder="e.g., 28" required>
+                    </div>
+
+                    <div class="form-group">
+                        <label class="form-label" for="nationality">
+                            Nationality <span class="required">*</span>
+                        </label>
+                        <select id="nationality" name="nationality" class="form-select" required data-custom-select>
+                            <option value="">Select country</option>
+                            <option value="Afghanistan">Afghanistan</option>
+                            <option value="Argentina">Argentina</option>
+                            <option value="Australia">Australia</option>
+                            <option value="Bangladesh">Bangladesh</option>
+                            <option value="Belgium">Belgium</option>
+                            <option value="Brazil">Brazil</option>
+                            <option value="Canada">Canada</option>
+                            <option value="China">China</option>
+                            <option value="Egypt">Egypt</option>
+                            <option value="France">France</option>
+                            <option value="Germany">Germany</option>
+                            <option value="Indonesia">Indonesia</option>
+                            <option value="Iran">Iran</option>
+                            <option value="Iraq">Iraq</option>
+                            <option value="Israel">Israel</option>
+                            <option value="Italy">Italy</option>
+                            <option value="Japan">Japan</option>
+                            <option value="Kenya">Kenya</option>
+                            <option value="Malaysia">Malaysia</option>
+                            <option value="Mexico">Mexico</option>
+                            <option value="Nepal">Nepal</option>
+                            <option value="Netherlands">Netherlands</option>
+                            <option value="New Zealand">New Zealand</option>
+                            <option value="Nigeria">Nigeria</option>
+                            <option value="Pakistan">Pakistan</option>
+                            <option value="Philippines">Philippines</option>
+                            <option value="Poland">Poland</option>
+                            <option value="Portugal">Portugal</option>
+                            <option value="Russia">Russia</option>
+                            <option value="Saudi Arabia">Saudi Arabia</option>
+                            <option value="Singapore">Singapore</option>
+                            <option value="South Africa">South Africa</option>
+                            <option value="South Korea">South Korea</option>
+                            <option value="Spain">Spain</option>
+                            <option value="Sri Lanka">Sri Lanka</option>
+                            <option value="Sweden">Sweden</option>
+                            <option value="Switzerland">Switzerland</option>
+                            <option value="Thailand">Thailand</option>
+                            <option value="Turkey">Turkey</option>
+                            <option value="UAE">UAE</option>
+                            <option value="UK">UK</option>
+                            <option value="Ukraine">Ukraine</option>
+                            <option value="USA">USA</option>
+                            <option value="Vietnam">Vietnam</option>
+                        </select>
+                    </div>
+                </div>
+
+                <div class="form-row">
+                    <div class="form-group">
+                        <label class="form-label" for="occupation">Occupation</label>
+                        <select id="occupation" name="occupation" class="form-select" data-custom-select>
+                            <option value="Professional">Professional</option>
+                            <option value="Business Owner">Business Owner</option>
+                            <option value="Student">Student</option>
+                            <option value="Academic">Academic</option>
+                            <option value="Government Employee">Government Employee</option>
+                            <option value="Self Employed">Self Employed</option>
+                            <option value="Retired">Retired</option>
+                            <option value="Homemaker">Homemaker</option>
+                        </select>
+                    </div>
+
+                    <div class="form-group">
+                        <label class="form-label" for="education">Education Level</label>
+                        <select id="education" name="education" class="form-select" data-custom-select>
+                            <option value="10th Pass">10th Pass</option>
+                            <option value="12th Pass">12th Pass</option>
+                            <option value="Graduate" selected>Graduate</option>
+                            <option value="Post Graduate">Post Graduate</option>
+                            <option value="Doctorate">Doctorate</option>
+                        </select>
+                    </div>
+                </div>
+            </div>
+
+            <div class="form-section">
+                <h2 class="form-section__title">Visa Details</h2>
+
+                <div class="form-row">
+                    <div class="form-group">
+                        <label class="form-label" for="visa_type">
+                            Visa Type <span class="required">*</span>
+                        </label>
+                        <select id="visa_type" name="visa_type" class="form-select" required data-custom-select>
+                            <option value="">Select visa type</option>
+                            <option value="Tourist">Tourist Visa</option>
+                            <option value="Business">Business Visa</option>
+                            <option value="Student">Student Visa</option>
+                            <option value="Employment">Employment Visa</option>
+                            <option value="Medical">Medical Visa</option>
+                            <option value="Conference">Conference Visa</option>
+                            <option value="Research">Research Visa</option>
+                            <option value="Entry">Entry Visa</option>
+                        </select>
+                    </div>
+
+                    <div class="form-group">
+                        <label class="form-label" for="duration">Duration Requested (days)</label>
+                        <input type="number" id="duration" name="duration" class="form-input" min="1" max="365"
+                            value="30" placeholder="e.g., 30">
+                    </div>
+                </div>
+
+                <div class="form-row">
+                    <div class="form-group">
+                        <label class="form-label" for="previous_visits">Previous India Visits</label>
+                        <input type="number" id="previous_visits" name="previous_visits" class="form-input" min="0"
+                            max="50" value="0" placeholder="0">
+                    </div>
+
+                    <div class="form-group">
+                        <label class="form-label" for="application_month">Application Month</label>
+                        <select id="application_month" name="application_month" class="form-select" data-custom-select>
+                            <option value="1">January</option>
+                            <option value="2">February</option>
+                            <option value="3">March</option>
+                            <option value="4">April</option>
+                            <option value="5">May</option>
+                            <option value="6">June</option>
+                            <option value="7">July</option>
+                            <option value="8">August</option>
+                            <option value="9">September</option>
+                            <option value="10">October</option>
+                            <option value="11">November</option>
+                            <option value="12">December</option>
+                        </select>
+                    </div>
+                </div>
+            </div>
+
+            <div class="form-section">
+                <h2 class="form-section__title">Supporting Details</h2>
+
+                <div class="form-row">
+                    <div class="form-group">
+                        <label class="form-label" for="financial_proof">Financial Proof (USD)</label>
+                        <input type="number" id="financial_proof" name="financial_proof" class="form-input" min="0"
+                            value="15000" placeholder="e.g., 15000">
+                    </div>
+
+                    <div class="form-group" style="justify-content: flex-end;">
+                        <label class="form-checkbox">
+                            <input type="checkbox" id="has_sponsor" name="has_sponsor">
+                            <span>I have a sponsor in India</span>
+                        </label>
+                    </div>
+                </div>
+
+                <div class="form-row" style="margin-top: 16px;">
+                    <div class="form-group">
+                        <label class="form-checkbox">
+                            <input type="checkbox" id="documents_complete" name="documents_complete" checked>
+                            <span>All documents are complete</span>
+                        </label>
+                    </div>
+
+                    <div class="form-group">
+                        <label class="form-checkbox">
+                            <input type="checkbox" id="express_processing" name="express_processing">
+                            <span>Express processing requested</span>
+                        </label>
+                    </div>
+                </div>
+            </div>
+
+            <div class="form-actions">
+                <button type="button" class="btn btn--outline" onclick="resetForm()">Clear Form</button>
+                <button type="submit" class="btn btn--accent btn--large" id="submit-btn">Get Processing
+                    Estimate</button>
+            </div>
+        </form>
+
+        <div class="loading" id="loading">
+            <span class="loading__spinner"></span>
+            <span class="loading__text">Analyzing your application with AI...</span>
+        </div>
+
+        <div class="results" id="results-panel">
+            <div class="results-card">
+                <div class="results-header">AI Prediction Results</div>
+
+                <div class="results-body">
+                    <div class="results-main">
+                        <div class="results-days" id="result-days">-- <span>days</span></div>
+                        <p class="results-range" id="result-range">Estimated range: -- to -- days</p>
+                    </div>
+
+                    <div class="results-grid">
+                        <div class="result-item">
+                            <div class="result-item__label">Risk Level</div>
+                            <div class="result-item__value" id="result-risk">--</div>
+                        </div>
+                        <div class="result-item">
+                            <div class="result-item__label">Approval Likelihood</div>
+                            <div class="result-item__value" id="result-approval">--</div>
+                        </div>
+                        <div class="result-item">
+                            <div class="result-item__label">Country Average</div>
+                            <div class="result-item__value" id="result-country-avg">-- days</div>
+                        </div>
+                        <div class="result-item">
+                            <div class="result-item__label">Visa Type Average</div>
+                            <div class="result-item__value" id="result-visa-avg">-- days</div>
+                        </div>
+                    </div>
+
+                    <div class="risk-section">
+                        <h3 class="risk-section__title">Risk Assessment</h3>
+                        <div class="risk-bar">
+                            <div class="risk-bar__fill" id="risk-gauge-fill"></div>
+                        </div>
+                        <div class="risk-labels">
+                            <span>Low Risk</span>
+                            <span>Medium</span>
+                            <span>High Risk</span>
+                        </div>
+                    </div>
+
+                    <div class="feature-importance">
+                        <h3 class="feature-importance__title">ML Feature Importance</h3>
+                        <div id="feature-importance-container">
+                            <div class="importance-item">
+                                <span class="importance-item__label">Visa Type</span>
+                                <div class="importance-item__bar">
+                                    <div class="importance-item__fill" style="width: 85%"></div>
+                                </div>
+                                <span class="importance-item__value">85%</span>
+                            </div>
+                            <div class="importance-item">
+                                <span class="importance-item__label">Nationality</span>
+                                <div class="importance-item__bar">
+                                    <div class="importance-item__fill" style="width: 72%"></div>
+                                </div>
+                                <span class="importance-item__value">72%</span>
+                            </div>
+                            <div class="importance-item">
+                                <span class="importance-item__label">Season</span>
+                                <div class="importance-item__bar">
+                                    <div class="importance-item__fill" style="width: 58%"></div>
+                                </div>
+                                <span class="importance-item__value">58%</span>
+                            </div>
+                            <div class="importance-item">
+                                <span class="importance-item__label">Documents</span>
+                                <div class="importance-item__bar">
+                                    <div class="importance-item__fill" style="width: 45%"></div>
+                                </div>
+                                <span class="importance-item__value">45%</span>
+                            </div>
+                            <div class="importance-item">
+                                <span class="importance-item__label">Financial</span>
+                                <div class="importance-item__bar">
+                                    <div class="importance-item__fill" style="width: 32%"></div>
+                                </div>
+                                <span class="importance-item__value">32%</span>
+                            </div>
+                        </div>
+                    </div>
+
+                    <div class="factors">
+                        <h3 class="factors__title">Your Application Factors</h3>
+                        <div class="factors__grid" id="result-factors"></div>
+                    </div>
+
+                    <div class="timeline-section">
+                        <h3 class="timeline-section__title">Expected Timeline</h3>
+                        <div id="timeline-container"></div>
+                    </div>
+
+                    <!-- NEW: Model Confidence Section -->
+                    <div class="model-confidence-section">
+                        <h3 class="section-title">AI Model Confidence</h3>
+                        <div class="confidence-container">
+                            <div class="confidence-gauge">
+                                <svg viewBox="0 0 120 120" class="confidence-svg">
+                                    <circle cx="60" cy="60" r="54" stroke="#e2e8f0" stroke-width="8" fill="none" />
+                                    <circle id="confidence-circle" cx="60" cy="60" r="54" stroke="var(--success)"
+                                        stroke-width="8" fill="none" stroke-dasharray="339.3" stroke-dashoffset="339.3"
+                                        stroke-linecap="round" transform="rotate(-90 60 60)"
+                                        class="confidence-circle" />
+                                </svg>
+                                <div class="confidence-value">
+                                    <span id="confidence-percent">77</span>%
+                                    <small>Model Accuracy</small>
+                                </div>
+                            </div>
+                            <div class="confidence-details">
+                                <div class="confidence-stat">
+                                    <span class="confidence-stat__value" id="training-samples">2,000+</span>
+                                    <span class="confidence-stat__label">Training Samples</span>
+                                </div>
+                                <div class="confidence-stat">
+                                    <span class="confidence-stat__value" id="r2-score">0.77</span>
+                                    <span class="confidence-stat__label">R² Score</span>
+                                </div>
+                                <div class="confidence-stat">
+                                    <span class="confidence-stat__value" id="mae-score">±2.1</span>
+                                    <span class="confidence-stat__label">Days Error Margin</span>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+
+                    <!-- NEW: Similar Applications Section -->
+                    <div class="similar-apps-section">
+                        <h3 class="section-title">Compare with Similar Applications</h3>
+                        <div class="comparison-chart" id="comparison-chart">
+                            <div class="comparison-item">
+                                <div class="comparison-label">Your Estimate</div>
+                                <div class="comparison-bar-container">
+                                    <div class="comparison-bar comparison-bar--you" id="your-estimate-bar"
+                                        style="width: 0%"></div>
+                                </div>
+                                <div class="comparison-value" id="your-estimate-value">-- days</div>
+                            </div>
+                            <div class="comparison-item">
+                                <div class="comparison-label">Same Visa Type Avg</div>
+                                <div class="comparison-bar-container">
+                                    <div class="comparison-bar comparison-bar--visa" id="visa-avg-bar"
+                                        style="width: 0%"></div>
+                                </div>
+                                <div class="comparison-value" id="visa-avg-value">-- days</div>
+                            </div>
+                            <div class="comparison-item">
+                                <div class="comparison-label">Same Country Avg</div>
+                                <div class="comparison-bar-container">
+                                    <div class="comparison-bar comparison-bar--country" id="country-avg-bar"
+                                        style="width: 0%"></div>
+                                </div>
+                                <div class="comparison-value" id="country-avg-value">-- days</div>
+                            </div>
+                            <div class="comparison-item">
+                                <div class="comparison-label">Overall Average</div>
+                                <div class="comparison-bar-container">
+                                    <div class="comparison-bar comparison-bar--overall" id="overall-avg-bar"
+                                        style="width: 0%"></div>
+                                </div>
+                                <div class="comparison-value" id="overall-avg-value">8.2 days</div>
+                            </div>
+                        </div>
+                    </div>
+
+                    <!-- NEW: AI Model Insights -->
+                    <div class="ai-insights-section">
+                        <h3 class="section-title">AI Model Insights</h3>
+                        <div class="insights-grid">
+                            <div class="insight-card">
+                                <div class="insight-icon insight-icon--neural">
+                                    <svg viewBox="0 0 24 24" width="24" height="24" stroke="currentColor" fill="none"
+                                        stroke-width="2">
+                                        <circle cx="12" cy="5" r="2" />
+                                        <circle cx="5" cy="12" r="2" />
+                                        <circle cx="19" cy="12" r="2" />
+                                        <circle cx="12" cy="19" r="2" />
+                                        <circle cx="12" cy="12" r="3" />
+                                        <path d="M12 7v3M12 14v3M9 12H7M17 12h-2" />
+                                    </svg>
+                                </div>
+                                <h4>Linear Regression</h4>
+                                <p>Core ML algorithm trained on historical visa processing data</p>
+                            </div>
+                            <div class="insight-card">
+                                <div class="insight-icon insight-icon--data">
+                                    <svg viewBox="0 0 24 24" width="24" height="24" stroke="currentColor" fill="none"
+                                        stroke-width="2">
+                                        <path d="M3 3v18h18" />
+                                        <path d="M7 16l4-4 4 4 5-6" />
+                                    </svg>
+                                </div>
+                                <h4>15+ Features</h4>
+                                <p>Engineered features including seasonal index & risk scores</p>
+                            </div>
+                            <div class="insight-card">
+                                <div class="insight-icon insight-icon--time">
+                                    <svg viewBox="0 0 24 24" width="24" height="24" stroke="currentColor" fill="none"
+                                        stroke-width="2">
+                                        <circle cx="12" cy="12" r="10" />
+                                        <path d="M12 6v6l4 2" />
+                                    </svg>
+                                </div>
+                                <h4>Real-Time</h4>
+                                <p>Instant predictions via FastAPI backend</p>
+                            </div>
+                        </div>
+                    </div>
+
+                    <!-- NEW: AI-Generated Natural Language Summary -->
+                    <div class="ai-summary-section" id="ai-summary-section" style="display:none;">
+                        <h3 class="section-title">AI-Generated Analysis</h3>
+                        <div class="ai-summary" id="ai-summary-content">
+                            <div class="ai-summary__text" id="ai-summary-text"></div>
+                            <div class="ai-summary__badge">
+                                <svg viewBox="0 0 24 24" width="14" height="14" fill="none" stroke="currentColor"
+                                    stroke-width="2">
+                                    <path d="M12 2a10 10 0 1 0 0 20 10 10 0 0 0 0-20z" />
+                                    <path d="M12 6v6l4 2" />
+                                </svg>
+                                Generated by VisaChronos AI
+                            </div>
+                        </div>
+                    </div>
+
+                    <!-- NEW: Waterfall Chart — Feature Contribution -->
+                    <div class="waterfall-section" id="waterfall-section" style="display:none;">
+                        <h3 class="section-title">Feature Impact Waterfall</h3>
+                        <p class="section-subtitle">How each factor shifts your processing time from the baseline
+                            average</p>
+                        <div class="waterfall-chart" id="waterfall-chart"></div>
+                    </div>
+
+                    <!-- NEW: What-If Scenario Analysis -->
+                    <div class="whatif-section" id="whatif-section" style="display:none;">
+                        <h3 class="section-title">What-If Scenario Analysis</h3>
+                        <p class="section-subtitle">See how different choices could change your processing time</p>
+                        <div class="whatif-grid" id="whatif-grid">
+                            <div class="whatif-loading">
+                                <div class="whatif-spinner"></div>
+                                <span>Running AI scenario analysis...</span>
+                            </div>
+                        </div>
+                    </div>
+
+                    <!-- NEW: Optimal Month Recommender -->
+                    <div class="optimal-month-section" id="optimal-month-section" style="display:none;">
+                        <h3 class="section-title">Optimal Month to Apply</h3>
+                        <p class="section-subtitle">AI-predicted processing time for each month of the year</p>
+                        <div class="optimal-month-chart" id="optimal-month-chart">
+                            <div class="whatif-loading">
+                                <div class="whatif-spinner"></div>
+                                <span>Analyzing all 12 months...</span>
+                            </div>
+                        </div>
+                        <div class="optimal-month-recommendation" id="optimal-month-recommendation"
+                            style="display:none;"></div>
+                    </div>
+
+                </div>
+            </div>
+
+            <div
+                style="text-align: center; margin-top: 24px; display: flex; gap: 16px; justify-content: center; flex-wrap: wrap;">
+                <button class="btn btn--outline" onclick="resetAndScroll()">Try Another Estimate</button>
+                <button class="pdf-btn" onclick="downloadPDF()">
+                    <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                        <path d="M14 2H6a2 2 0 0 0-2 2v16a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2V8z" />
+                        <polyline points="14 2 14 8 20 8" />
+                        <line x1="12" y1="18" x2="12" y2="12" />
+                        <polyline points="9 15 12 18 15 15" />
+                    </svg>
+                    Download PDF
+                </button>
+            </div>
+
+            <!-- Monthly Trends -->
+            <div class="trends-section" id="trends-section">
+                <h3>📈 Monthly Processing Trends</h3>
+                <div class="trends-chart">
+                    <div class="trend-bar">
+                        <div class="trend-bar__value">9.2</div>
+                        <div class="trend-bar__fill" style="height: 85%"></div>
+                        <div class="trend-bar__label">Sep</div>
+                    </div>
+                    <div class="trend-bar">
+                        <div class="trend-bar__value">9.8</div>
+                        <div class="trend-bar__fill" style="height: 92%"></div>
+                        <div class="trend-bar__label">Oct</div>
+                    </div>
+                    <div class="trend-bar">
+                        <div class="trend-bar__value">10.1</div>
+                        <div class="trend-bar__fill" style="height: 100%"></div>
+                        <div class="trend-bar__label">Nov</div>
+                    </div>
+                    <div class="trend-bar">
+                        <div class="trend-bar__value">9.5</div>
+                        <div class="trend-bar__fill" style="height: 88%"></div>
+                        <div class="trend-bar__label">Dec</div>
+                    </div>
+                    <div class="trend-bar">
+                        <div class="trend-bar__value">8.3</div>
+                        <div class="trend-bar__fill" style="height: 72%"></div>
+                        <div class="trend-bar__label">Jan</div>
+                    </div>
+                    <div class="trend-bar">
+                        <div class="trend-bar__value">7.8</div>
+                        <div class="trend-bar__fill trend-bar__fill--current" style="height: 65%"></div>
+                        <div class="trend-bar__label">Feb</div>
+                    </div>
+                </div>
+                <p style="font-size: 0.875rem; color: var(--text-muted); margin-top: 12px; text-align: center;">
+                    📉 Current month shows <strong>21% faster</strong> processing vs peak season (Oct-Nov)
+                </p>
+            </div>
+
+            <!-- Prediction History -->
+            <div class="history-panel" id="history-panel">
+                <h3>📋 Your Prediction History</h3>
+                <ul class="history-list" id="history-list">
+                    <li class="history-item" style="color: var(--text-muted); font-style: italic;">
+                        No predictions yet. Submit a prediction to see your history.
+                    </li>
+                </ul>
+                <button class="btn btn--outline" style="margin-top: 16px; width: 100%;" onclick="clearHistory()">
+                    Clear History
+                </button>
+            </div>
+        </div>
+    </div>
+
+    <footer class="footer">
+        <div class="container footer__inner">
+            <div class="footer__brand">
+                <svg width="28" height="28" viewBox="0 0 40 40" fill="none">
+                    <circle cx="20" cy="20" r="15" stroke="rgba(255,255,255,0.5)" stroke-width="2" fill="none" />
+                    <path d="M12 12L20 28L28 12" stroke="rgba(255,255,255,0.8)" stroke-width="3" fill="none" />
+                </svg>
+                <span>VisaChronos</span>
+            </div>
+            <p class="footer__text">© 2026 VisaChronos | Infosys Springboard Project by Deepak A</p>
+            <div class="footer__links">
+                <a href="/" class="footer__link">Home</a>
+                <a href="/visa-info.html" class="footer__link">Visa Info</a>
+                <a href="/#analytics" class="footer__link">Analytics</a>
+            </div>
+        </div>
+    </footer>
+
+    <!-- Back to Top Button -->
+    <button id="back-to-top" class="back-to-top" aria-label="Back to top">
+        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round"
+            stroke-linejoin="round">
+            <path d="M18 15l-6-6-6 6" />
+        </svg>
+    </button>
+
+    <script src="app.js?v=20260212"></script>
+</body>
+
+</html>
